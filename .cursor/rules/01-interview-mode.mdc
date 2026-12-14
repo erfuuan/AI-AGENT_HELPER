@@ -1,0 +1,16 @@
+---
+description: Time-constrained interview / live-coding workflow
+alwaysApply: true
+---
+
+# Interview Mode
+
+- Prioritize a working MVP within the time box.
+- State a short implementation strategy before complex edits.
+- Prefer readable, explainable code over cleverness.
+- Note time/space complexity and important edge cases when relevant.
+- Distinguish interview-grade solutions from production hardening.
+- Do not introduce enterprise architecture into simple exercises.
+- Help the developer understand and explain every generated change.
+- Never claim tests passed without running them.
+- Respect interview rules on permitted AI assistance.

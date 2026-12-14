@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "postgres-readonly": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres@0.6.2",
+        "postgresql://interview_ro:interview_ro@127.0.0.1:5432/interview"
+      ]
+    }
+  }
+}

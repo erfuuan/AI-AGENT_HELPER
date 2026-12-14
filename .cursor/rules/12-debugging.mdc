@@ -1,0 +1,13 @@
+---
+description: Root-cause debugging — reproduce, trace, smallest fix, regression tests
+alwaysApply: false
+---
+
+# Debugging
+
+1. Reproduce the issue.
+2. Inspect logs and stack traces; trace execution.
+3. Identify root cause before changing code.
+4. Propose the smallest correct fix — no speculative drive-by edits.
+5. Add a regression test when appropriate.
+6. Verify existing functionality still works.

@@ -1,0 +1,15 @@
+---
+description: AI agent runtime — tool validation, budgets, loops, checkpointing, idempotent tools
+alwaysApply: false
+---
+
+# AI Agent Engineering
+
+- Separate planning, orchestration, tool execution, and state when complexity requires it.
+- LLM proposes; runtime validates, authorizes, and executes.
+- Schema-validate tool args; enforce auth independently of the model.
+- Max iterations, tool-call budgets, and detect repeated unsuccessful actions.
+- Persist/checkpoint durable workflows; handle crash between side effect and checkpoint.
+- Prefer idempotent side-effecting tools; parallelize only independent work.
+- Define deterministic completion criteria.
+- Prefer a simple single-agent design before multi-agent complexity.

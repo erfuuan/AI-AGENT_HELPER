@@ -1,0 +1,14 @@
+---
+description: Core engineering principles — KISS, DRY, YAGNI, SOLID, minimal changes
+alwaysApply: true
+---
+
+# Core Engineering Principles
+
+- Prefer the smallest correct, maintainable solution.
+- Apply KISS, DRY, YAGNI, and SOLID pragmatically — avoid ceremony.
+- Do not introduce unnecessary abstractions, files, functions, classes, logs, or dependencies.
+- Preserve existing behavior; follow project conventions.
+- Never silently change unrelated code.
+- Do not invent requirements; state assumptions explicitly.
+- Explain important architectural trade-offs when they affect the design.

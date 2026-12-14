@@ -1,0 +1,15 @@
+---
+description: LLM provider abstraction, structured outputs, budgets, streaming, evaluation
+alwaysApply: false
+---
+
+# AI Engineering
+
+- Separate providers from application logic; abstract only when justified.
+- Treat model output as untrusted; validate structured outputs structurally and for business rules.
+- Never trust model claims of success — verify with tools/tests.
+- Route models by quality, latency, and cost; track usage/cost.
+- Apply token and execution budgets; bounded retries.
+- Support cancellation and streaming where appropriate.
+- Avoid hardcoding provider-specific behavior into business logic.
+- Prefer measured evaluation over assumption when selecting models.

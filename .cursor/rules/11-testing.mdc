@@ -1,0 +1,14 @@
+---
+description: Testing quality — acceptance criteria, integration tests, concurrency, honest results
+globs: **/*.spec.ts, **/*.spec.tsx, **/*.test.ts, **/*.test.tsx, **/*.spec.js, **/*.test.js, **/__tests__/**, **/e2e/**, **/test/**
+alwaysApply: false
+---
+
+# Testing & Quality
+
+- Define acceptance criteria before implementation.
+- Test observable behavior: success, failure, and important edge cases.
+- Test concurrency when races matter; prefer real DB integration tests when appropriate.
+- Avoid excessive mocking; never change tests only to hide bugs.
+- Run typecheck/lint/relevant tests; report actual results.
+- Clearly separate verified behavior from assumptions.

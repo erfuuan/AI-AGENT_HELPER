@@ -1,0 +1,16 @@
+---
+description: Distributed systems — idempotency, retries, outbox, timeouts, graceful shutdown
+alwaysApply: false
+---
+
+# Distributed Systems
+
+- Design for partial failure; assume at-least-once delivery (not exactly-once).
+- Make retryable side effects idempotent.
+- Use transactional outbox when DB write + message publish must be atomic.
+- Bounded retries with exponential backoff + jitter; apply timeouts/deadlines.
+- Circuit breakers and bulkheads only when justified.
+- Distributed locks expire; use fencing tokens if stale workers can corrupt state.
+- Consider backpressure, rate limiting, and load shedding.
+- Design for graceful shutdown.
+- Explain availability, reliability, consistency, and scalability trade-offs.

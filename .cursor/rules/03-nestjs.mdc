@@ -1,0 +1,16 @@
+---
+description: NestJS modular architecture — thin controllers, DI, DTOs, avoid circular deps
+globs: **/*.module.ts, **/*.controller.ts, **/*.service.ts, **/*.guard.ts, **/*.pipe.ts, **/*.interceptor.ts, **/*.filter.ts, **/*.dto.ts, **/apps/backend/**/*.ts
+alwaysApply: false
+---
+
+# NestJS Architecture
+
+- Follow existing modular structure; keep controllers thin.
+- Put business logic in services or clear domain components.
+- Use dependency injection; validate DTOs at boundaries.
+- Separate infrastructure from domain only when complexity justifies it.
+- Use guards, pipes, interceptors, and filters appropriately.
+- Avoid circular dependencies.
+- Do not invent generic repositories/base services without clear need.
+- Apply DDD/CQRS/Clean Architecture only when complexity warrants it.

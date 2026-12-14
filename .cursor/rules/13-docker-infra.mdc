@@ -1,0 +1,15 @@
+---
+description: Docker Compose and local infrastructure — pins, healthchecks, isolation
+globs: **/Dockerfile*, **/docker-compose*.yml, **/docker-compose*.yaml, **/compose*.yml, **/compose*.yaml, **/nginx/**, **/apisix/**
+alwaysApply: false
+---
+
+# Docker & Infrastructure
+
+- Use Compose for local infra when appropriate; pin compatible image versions.
+- Health checks, persistent volumes when needed, resource limits.
+- Avoid unnecessary exposed ports and privileged containers unless approved.
+- Never expose the Docker socket to untrusted workloads.
+- Keep generated app execution isolated.
+- Do not add Kubernetes/Terraform to simple interview tasks without need.
+- Explain service discovery / routing / deployment trade-offs when designing systems.

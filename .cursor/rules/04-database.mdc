@@ -1,0 +1,16 @@
+---
+description: Database engineering — constraints, transactions, concurrency, migrations
+globs: **/*.sql, **/*.prisma, **/migrations/**, **/drizzle/**, **/typeorm/**, **/entities/**, **/schemas/**, **/repositories/**
+alwaysApply: false
+---
+
+# Database Engineering
+
+- Treat the DB as source of truth for durable invariants; enforce with constraints.
+- Use transactions for atomic multi-step writes.
+- Prevent unsafe read-modify-write; prefer atomic updates for concurrent state.
+- Know isolation levels, locking, optimistic vs pessimistic concurrency.
+- Use consistent lock ordering; handle deadlocks.
+- Avoid N+1; inspect query plans before speculative indexes.
+- Safe migrations only; never run destructive DB ops without approval.
+- Never use floating-point for financial balances.

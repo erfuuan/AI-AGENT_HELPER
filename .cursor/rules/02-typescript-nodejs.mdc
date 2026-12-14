@@ -1,0 +1,16 @@
+---
+description: Strict TypeScript and Node.js async, streams, and concurrency practices
+globs: **/*.ts, **/*.tsx, **/*.mts, **/*.cts, **/*.js, **/*.mjs, **/*.cjs
+alwaysApply: false
+---
+
+# TypeScript & Node.js
+
+- Use strict TypeScript; avoid unnecessary `any`; prefer explicit meaningful types.
+- Validate untrusted input at runtime (e.g. Zod/class-validator).
+- Handle Promise rejections; never leave floating promises.
+- Avoid blocking the event loop; use bounded concurrency for parallel work.
+- Understand microtasks vs macrotasks when ordering matters.
+- Prefer `AbortSignal` for cancellation.
+- Use streams and backpressure for large payloads.
+- Prefer native Node APIs when sufficient; avoid unnecessary packages.

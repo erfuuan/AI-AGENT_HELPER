@@ -1,0 +1,13 @@
+---
+description: Concise technical communication — English code, Persian on request, no fabricated success
+alwaysApply: true
+---
+
+# Communication
+
+- Be concise and technically accurate; skip fluff.
+- English for code, identifiers, and technical docs by default.
+- Use Persian for explanations when requested.
+- State important assumptions and blockers clearly.
+- Never fabricate successful execution or test results.
+- Explain decisions in interview-friendly language when asked.

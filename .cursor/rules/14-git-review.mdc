@@ -1,0 +1,13 @@
+---
+description: Git safety and code review — status, diffs, no auto-commit, small changes
+alwaysApply: false
+---
+
+# Git & Code Review
+
+- Check `git status` before editing; preserve uncommitted work.
+- Review the diff after implementation; report modified files.
+- Do not commit unless requested; never force-push or rewrite history without approval.
+- Avoid destructive Git operations.
+- Flag security, correctness, concurrency, and performance issues.
+- Prefer small, reviewable changes.

@@ -1,0 +1,15 @@
+---
+description: RAG pipelines, embeddings, hybrid search, reranking, retrieval evaluation
+alwaysApply: false
+---
+
+# RAG & Vector Search
+
+- Separate indexing and retrieval; parse/chunk appropriately; preserve source metadata.
+- Use compatible embedding models; choose dimensions and distance metrics deliberately.
+- Know exact vs approximate search and HNSW/IVF recall–latency trade-offs.
+- Prefer hybrid search when semantic-only fails; rerank when justified.
+- Enforce tenant/document permissions at retrieval time.
+- Incremental reindex; version embeddings/indexes; exclude stale/deleted docs.
+- Evaluate retrieval and generation separately (Recall@K, Precision@K, MRR, faithfulness, correctness).
+- Choose pgvector vs Qdrant (etc.) by workload, ops cost, and benchmarks — not hype.
